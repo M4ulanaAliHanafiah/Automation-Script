@@ -34,7 +34,7 @@ export default defineConfig({
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
     storageState: 'storageState.json',
-    headless: false,
+    headless: true,
     screenshot: 'only-on-failure',   // ambil screenshot HANYA kalau test gagal
     video: 'retain-on-failure',
   },
