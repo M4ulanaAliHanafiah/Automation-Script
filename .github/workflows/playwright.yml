@@ -8,8 +8,8 @@ on:
 
 permissions:
   contents: read
-  pages: write        # 👈 wajib buat GitHub Pages
-  id-token: write      # 👈 wajib buat GitHub Pages
+  pages: write
+  id-token: write
 
 jobs:
   test:
@@ -41,7 +41,7 @@ jobs:
           path: playwright-report/
           retention-days: 7
 
-      # 👇 BAGIAN BARU: publish report ke GitHub Pages
+      # publish report ke GitHub Pages
       - name: Upload report ke Pages
         if: always()
         uses: actions/upload-pages-artifact@v3
